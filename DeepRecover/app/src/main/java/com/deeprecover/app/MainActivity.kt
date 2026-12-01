@@ -1,6 +1,6 @@
 package com.deeprecover.app
 
-import android.app.Activity
+import androidx.activity.ComponentActivity
 import android.content.Intent
 import android.graphics.Typeface
 import android.net.Uri
@@ -26,7 +26,7 @@ data class VideoHit(
     val integrity: String
 )
 
-class MainActivity : Activity() {
+class MainActivity : ComponentActivity() {
     private val hits = mutableListOf<VideoHit>()
     private lateinit var root: LinearLayout
     private lateinit var status: TextView
